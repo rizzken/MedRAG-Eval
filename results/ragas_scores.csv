@@ -1,0 +1,45 @@
+question,response,reference,context_precision,context_recall,noise_sensitivity,answer_relevancy,faithfulness
+which cells chordoma develops from?,"Chordoma develops from notochord cells that are left behind in the spine or skull after birth. Specifically, these cells can survive beyond fetal development and, due to a change in the gene that carries instructions for making a protein essential for spine formation, may begin to divide too quickly and form chordomas.",notochord cells,1.0,1.0,0.666667,0.896372,1.0
+which symtoms will patient have with chordoma compressing spinal cord in thoracic spine?,"Based on the provided context, symptoms of chordoma compressing the spinal cord in the thoracic region can include:
+
+- Numbness, tingling, or weakness in the arms or legs
+- Pain in the lower back
+
+These symptoms arise due to the compression of nerves by the chordoma tumor.","Numbness, tingling, or weakness in your legs, loss of bowel or bladder control",0.125,1.0,0.333333,0.952421,0.333333
+why doctors may order bone scan and lungs ct as part of workup of chordoma?,"Doctors may order a bone scan and a CT (computed tomography) scan of the lungs as part of the workup for chordoma because:
+
+1. **Bone Scan**: Chordomas can grow in the bones of the skull and spine, so a bone scan helps to detect any abnormalities or spread of the cancer within the skeletal system.
+
+2. **CT Scan of the Lungs**: Since chordomas can sometimes metastasize (spread) to other organs like the lungs, a CT scan of the lungs is performed to check for any signs of cancer in these areas.
+
+These imaging tests are crucial for understanding the extent and location of the chordoma, which helps in planning the appropriate treatment strategy.",to check for potential spread of the tumor,0.0,1.0,0.0,0.852357,0.25
+which gene problem causes SMA?,"The main gene problem causing Spinal Muscular Atrophy (SMA) is changes to the SMN1 gene on chromosome 5 (5q13.2). About 94% of people with SMA have lost copies of the SMN1 gene, leading to a reduced ability to produce enough SMN protein. This results in the spinal cord cells not being able to send strong signals to control lower body muscles effectively.
+
+In rare cases, changes to other genes can also lead to SMA:
+- The UBE1 gene, which makes the ubiquitin-activating enzyme 1.
+- The DYNC1H1 gene, known as SMA-LED (Late-Onset Spinal Muscular Atrophy), which shows symptoms in early infancy or childhood.
+
+These alternative genetic causes are much less common than the primary SMN1 gene issue.",SMN1,0.407937,1.0,0.0,0.846111,1.0
+what happens with spinal cord without SMN protein?,"Without enough SMN protein, your spinal cord can't send strong signals to control your lower body muscles. This leads to muscle weakness and atrophy because the muscles do not receive proper nerve signals to function properly.",spinal cord can't send strong signals to control   muscles. then  the muscle cells  slowly die,0.875,1.0,0.5,0.805761,1.0
+how SMA usually gets diagnosed in USA?,"Spinal muscular atrophy (SMA) is usually diagnosed at birth through newborn screening. The context states that newborn screening detects about 95% of newborns with SMA and that it is part of the Recommended Uniform Screening Panel (RUSP). As individuals get older, diagnosing SMA becomes more challenging due to symptoms that can be similar to other conditions.",SMA is part of the recommended uniform screening Panel and is performed at birth,1.0,1.0,0.666667,0.640029,0.666667
+which gene therapy drugs are approved by fda in USA?,"The FDA has approved three medications to treat Spinal Muscular Atrophy (SMA): nusinersen (Spinraza), onasemnogene abeparvovec-xioi (Zolgensma), and risdiplam (Evrysdi). These are forms of gene therapy that affect the genes involved in SMA.","nusinersen (Spinraza), onasemnogene abeparvovec-xioi (Zolgensma), and risdiplam (Evrysdi)",0.833333,1.0,1.0,0.714387,1.0
+which types of spinal stenosis there are?,"There are three main types of spinal stenosis mentioned in the context:
+
+1. Cervical spinal stenosis, which involves narrowing in the spinal canal in your neck area.
+2. Lumbar spinal stenosis, where there's narrowing in the spinal canal in your lower back, and this is the most common type.
+3. Thoracic spinal stenosis, though it is noted to be much less common than cervical or lumbar spinal stenosis.","cervical, lumbar, thoracic",1.0,1.0,0.75,0.929146,0.75
+what usually causes narrowing of spinal canal?,"The narrowing of the spinal canal can be caused by several factors including:
+
+1. Thickened ligaments.
+2. Bone spurs due to osteoarthritis where extra bone growth narrows the space within the spinal canal.
+3. Herniated disks, where material from a disk presses on the spinal cord or nerves.
+4. Injuries that fracture or inflame part of the spine.
+5. Tumors that touch the spinal cord.
+6. Paget’s disease, which causes bones to grow abnormally large and brittle, narrowing the spinal canal.
+
+These factors can lead to pressure on the spinal cord and surrounding nerves, causing various symptoms such as pain, tingling, or numbness in different parts of the body.",bone spurs and thickened ligaments,0.975,1.0,0.714286,0.784511,0.857143
+"which symptom comes last, when the most severe spinal stenosis develops?","Based on the provided context, one of the symptoms that may develop as spinal stenosis progresses to its more severe stages is loss of bladder or bowel control. The context states, ""Loss of bladder or bowel control. In extreme cases, spinal stenosis weakens the nerves connected to"" which suggests this symptom can occur in the later, more severe stages of spinal stenosis. Therefore, loss of bladder or bowel control could be considered one of the symptoms that comes last when the most severe spinal stenosis develops.",bowel and bladder control loss,0.0,1.0,0.0,0.870179,0.666667
+what include laminectomy surgery?,Laminectomy surgery involves removing the back part of the affected vertebrae to reduce inflammation and relieve pressure on nerves or the spinal cord. This procedure helps address issues related to spinal stenosis by creating more space within the spinal canal.,removal of posterior part of the vertebral canal,1.0,1.0,0.666667,0.849978,1.0
+what is the main downside of using NSAIDS?,"The main downsides of using NSAIDs, as mentioned in the context, include the potential risk of heart attacks and strokes, which increases with higher doses of the drugs. Additionally, there is also the possibility of developing bleeding stomach ulcers.",risk of heart attack or stroke,0.666667,1.0,1.0,0.90522,1.0
+For which type of pain doctors use  steroid injections to trigger points?,"Doctors use steroid injections at trigger points to treat muscle pain in the arms, legs, lower back, and neck. Additionally, they can be used for fibromyalgia and tension headaches. Steroid injections help reduce inflammation and alleviate pain at these sites.",muscle pain and chronic pain involving tissue that surrounds muscle,0.866667,1.0,0.0,0.844711,0.375
+what is the main advantage of intrathecal drug delivery?,"The main advantage of intrathecal drug delivery is that it can provide significant pain control with a fraction of the dose required with oral medications. Additionally, because less medicine is required to control pain, this method can cause fewer side effects compared to oral medications.",less dose of pain medications needed and due to this patient will have less side effects,1.0,1.0,0.333333,0.956762,1.0
