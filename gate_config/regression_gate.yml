@@ -1,0 +1,4 @@
+#Ragas v.0.2.14, judge: qwen2.5:7b
+faithfulness:
+  baseline: 0.78 #Rounded from 0.778. The result of the 1st run.  
+  tolerance: 0.05 #Provisional, set by eye. To be recalibrated from run-to-run variance.
