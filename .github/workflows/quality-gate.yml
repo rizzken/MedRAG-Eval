@@ -1,0 +1,18 @@
+name: quality gate
+on: 
+  pull_request:
+  push:
+    branches-ignore: main
+jobs:
+  faithfulness-gate:
+    runs-on: ubuntu-latest
+    steps: 
+      - name: Git checkout
+        uses: actions/checkout@v7
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with: python-version: '3.11'
+      - name: Install dependencies
+        run: pip install -r requirements-ci.txt
+      - name: Run test
+        run: pytest
