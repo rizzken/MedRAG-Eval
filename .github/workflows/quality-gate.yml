@@ -1,8 +1,8 @@
 name: quality gate
 on: 
+  push: 
   pull_request:
-  push:
-    branches-ignore: main
+    branches: main
 jobs:
   faithfulness-gate:
     runs-on: ubuntu-latest
@@ -11,7 +11,8 @@ jobs:
         uses: actions/checkout@v7
       - name: Set up Python
         uses: actions/setup-python@v5
-        with: python-version: '3.11'
+        with: 
+          python-version: '3.11'
       - name: Install dependencies
         run: pip install -r requirements-ci.txt
       - name: Run test
